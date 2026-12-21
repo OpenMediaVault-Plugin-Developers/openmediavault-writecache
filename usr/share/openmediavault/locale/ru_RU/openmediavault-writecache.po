@@ -3,13 +3,17 @@
 # This file is distributed under the same license as the openmediavault-writecache package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Дмитрий <bardimnik@rambler.ru>, 2026
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-writecache\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 15:36+0000\n"
+"POT-Creation-Date: 2026-10-13 20:52+0000\n"
 "PO-Revision-Date: 2025-08-17 20:57+0000\n"
+"Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,44 +24,47 @@ msgstr ""
 msgid ""
 "A workspace shared folder must be selected when not using system memory."
 msgstr ""
+"Если системная память не используется, требуется выбрать общую папку-рабочую"
+" область."
 
 msgid ""
 "Algorithms are enumerated from the running kernel; the set varies by kernel "
 "build."
 msgstr ""
+"Алгоритмы перечислены из работающего ядра; набор зависит от сборки ядра."
 
 msgid "Compressed RAM (zram)"
-msgstr ""
+msgstr "Сжатая ОЗУ (zram)"
 
 msgid "Date & Time"
-msgstr ""
+msgstr "Дата и время"
 
 msgid "Details"
-msgstr ""
+msgstr "Подробнее"
 
 msgid "Enabled"
-msgstr ""
+msgstr "Включено"
 
 msgid "Event"
-msgstr ""
+msgstr "Событие"
 
 msgid "Flush"
-msgstr ""
+msgstr "Сброс на диск"
 
 msgid "Flush daily"
-msgstr ""
+msgstr "Ежедневный сброс"
 
 msgid "Flush hourly"
-msgstr ""
+msgstr "Ежечасный сброс"
 
 msgid "Flush on boot"
-msgstr ""
+msgstr "Сброс при загрузке"
 
 msgid "Flush on shutdown"
-msgstr ""
+msgstr "Сброс при выключении"
 
 msgid "Hour"
-msgstr ""
+msgstr "Час"
 
 msgid ""
 "If checked, writecache will use system memory to store changes.<br/>If "
@@ -65,92 +72,97 @@ msgid ""
 "folder. Changes are not lost if the system reboots or shuts down "
 "unexpectedly."
 msgstr ""
+"Если включено, writecache хранит изменения в системной памяти.<br/>Если "
+"выключено — в выбранной общей папке. Изменения не теряются при перезагрузке "
+"или неожиданном выключении системы."
 
 msgid "Journal storage"
-msgstr ""
+msgstr "Хранилище журнала"
 
 msgid "Level"
-msgstr ""
+msgstr "Уровень"
 
 msgid ""
 "Logical (uncompressed) capacity of the zram device. Accepts M/G suffix; e.g."
 " 256M, 512M, 1G. Actual RAM used is the compressed size, typically a "
 "fraction of this."
 msgstr ""
+"Логическая (несжатая) ёмкость устройства zram. Принимает суффиксы M/G; "
+"например 256M, 512M, 1G. Реальной ОЗУ расходуется сжатый размер — обычно "
+"доля от этого."
 
 msgid "Memory backing"
-msgstr ""
+msgstr "Хранение памяти"
 
 msgid "Minute"
-msgstr ""
+msgstr "Минута"
 
 msgid "Overlay paths and policy"
-msgstr ""
+msgstr "Пути и политика наложения"
 
 msgid "RAM (tmpfs)"
-msgstr ""
+msgstr "ОЗУ (tmpfs)"
 
 msgid "Rotate & Flush"
-msgstr ""
+msgstr "Ротация и сброс"
 
 msgid "Rotate on daily flush"
-msgstr ""
+msgstr "Ротация при ежедневном сбросе"
 
 msgid "Rotate on shutdown"
-msgstr ""
+msgstr "Ротация при выключении"
 
 msgid "Run journalctl rotate and sync before flush"
-msgstr ""
+msgstr "Выполнять journalctl rotate и sync перед сбросом"
 
 msgid "Running manual flush ..."
-msgstr ""
+msgstr "Ручной сброс ..."
 
 msgid "Running manual rotate and flush ..."
-msgstr ""
+msgstr "Ручная ротация и сброс ..."
 
 msgid "Services to reload/restart after flush"
-msgstr ""
+msgstr "Службы для перезагрузки после сброса"
 
 msgid ""
 "Size for /run/omv-writecache tmpfs. Accepts %, M/G suffix; e.g. 512M, 2G, "
 "25%."
 msgstr ""
+"Размер tmpfs для /run/omv-writecache. Принимает %, суффиксы M/G; например "
+"512M, 2G, 25%."
 
 msgid "Status"
-msgstr ""
+msgstr "Статус"
 
 msgid "Use system memory"
-msgstr ""
+msgstr "Использовать системную память"
 
 msgid "Used to store temporary writecache changes."
-msgstr ""
+msgstr "Для хранения временных изменений writecache."
 
 msgid "Workspace folder"
-msgstr ""
-
-msgid "Write Cache"
-msgstr ""
-
-msgid "Write Cache settings"
-msgstr ""
+msgstr "Папка-рабочая область"
 
 msgid "WriteCache"
-msgstr ""
+msgstr "WriteCache"
+
+msgid "WriteCache settings"
+msgstr "Настройки WriteCache"
 
 msgid "auto"
-msgstr ""
+msgstr "авто"
 
 msgid "persistent (disk)"
-msgstr ""
+msgstr "постоянный (диск)"
 
 msgid "tmpfs size"
-msgstr ""
+msgstr "размер tmpfs"
 
 msgid "volatile (RAM)"
-msgstr ""
+msgstr "энергозависимый (ОЗУ)"
 
 msgid "zram compression"
-msgstr ""
+msgstr "сжатие zram"
 
 msgid "zram size"
-msgstr ""
+msgstr "размер zram"

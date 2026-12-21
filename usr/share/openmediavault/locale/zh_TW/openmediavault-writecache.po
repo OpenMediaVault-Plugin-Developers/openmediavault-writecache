@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-writecache\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 15:36+0000\n"
+"POT-Creation-Date: 2026-10-13 20:52+0000\n"
 "PO-Revision-Date: 2025-08-17 20:57+0000\n"
 "Last-Translator: kochin <kochinc@outlook.com>, 2026\n"
 "Language-Team: Chinese (Taiwan) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_TW/)\n"
@@ -28,10 +28,10 @@ msgstr "當不使用系統記憶體時，必須選定一個工作空間共享檔
 msgid ""
 "Algorithms are enumerated from the running kernel; the set varies by kernel "
 "build."
-msgstr ""
+msgstr "演算法是從運行中的核心列舉出來的；演算法集組會因核心的建構而異。"
 
 msgid "Compressed RAM (zram)"
-msgstr ""
+msgstr "壓縮 RAM (zram)"
 
 msgid "Date & Time"
 msgstr "日期與時間"
@@ -83,9 +83,10 @@ msgid ""
 " 256M, 512M, 1G. Actual RAM used is the compressed size, typically a "
 "fraction of this."
 msgstr ""
+"zram 裝置的邏輯 (未壓縮) 容量。接受 M/G 字尾；例如：256M、512M、1G。實際 RAM 使用容量是壓縮後的大小，通常是其一小部分。"
 
 msgid "Memory backing"
-msgstr ""
+msgstr "記憶體背底"
 
 msgid "Minute"
 msgstr "分鐘"
@@ -94,7 +95,7 @@ msgid "Overlay paths and policy"
 msgstr "覆蓋路徑及策略"
 
 msgid "RAM (tmpfs)"
-msgstr ""
+msgstr "RAM (tmpfs)"
 
 msgid "Rotate & Flush"
 msgstr "輪換與清出"
@@ -134,14 +135,11 @@ msgstr "用來儲存暫時的 writecache 變更。"
 msgid "Workspace folder"
 msgstr "工作空間檔案夾"
 
-msgid "Write Cache"
-msgstr "寫出快取"
-
-msgid "Write Cache settings"
-msgstr "寫出快取設定"
-
 msgid "WriteCache"
 msgstr "WriteCache"
+
+msgid "WriteCache settings"
+msgstr "WriteCache 設定"
 
 msgid "auto"
 msgstr "自動"
@@ -156,7 +154,7 @@ msgid "volatile (RAM)"
 msgstr "易失性 (RAM)"
 
 msgid "zram compression"
-msgstr ""
+msgstr "zram 壓縮"
 
 msgid "zram size"
-msgstr ""
+msgstr "zram 大小"

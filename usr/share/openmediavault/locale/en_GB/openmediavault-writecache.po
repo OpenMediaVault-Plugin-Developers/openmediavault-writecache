@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-writecache\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 15:36+0000\n"
+"POT-Creation-Date: 2026-10-13 20:52+0000\n"
 "PO-Revision-Date: 2025-08-17 20:57+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>, 2026\n"
 "Language-Team: English (United Kingdom) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/en_GB/)\n"
@@ -144,14 +144,11 @@ msgstr "Used to store temporary writecache changes."
 msgid "Workspace folder"
 msgstr "Workspace folder"
 
-msgid "Write Cache"
-msgstr "Write Cache"
-
-msgid "Write Cache settings"
-msgstr "Write Cache settings"
-
 msgid "WriteCache"
 msgstr "WriteCache"
+
+msgid "WriteCache settings"
+msgstr "WriteCache settings"
 
 msgid "auto"
 msgstr "auto"

@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Giovanni Scafora <scafora.giovanni@gmail.com>, 2025
+# Giovanni Scafora <scafora.giovanni@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-writecache\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 15:36+0000\n"
+"POT-Creation-Date: 2026-10-13 20:52+0000\n"
 "PO-Revision-Date: 2025-08-17 20:57+0000\n"
-"Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2025\n"
+"Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -24,44 +24,48 @@ msgstr ""
 msgid ""
 "A workspace shared folder must be selected when not using system memory."
 msgstr ""
+"È necessario selezionare una cartella condivisa di lavoro quando non si "
+"utilizza la memoria di sistema."
 
 msgid ""
 "Algorithms are enumerated from the running kernel; the set varies by kernel "
 "build."
 msgstr ""
+"Gli algoritmi vengono enumerati dal kernel in esecuzione; il set varia a "
+"seconda della compilazione del kernel."
 
 msgid "Compressed RAM (zram)"
-msgstr ""
+msgstr "RAM compressa (zram)"
 
 msgid "Date & Time"
-msgstr ""
+msgstr "Data e ora"
 
 msgid "Details"
-msgstr ""
+msgstr "Dettagli"
 
 msgid "Enabled"
 msgstr "Abilitato"
 
 msgid "Event"
-msgstr ""
+msgstr "Evento"
 
 msgid "Flush"
-msgstr ""
+msgstr "Svuota"
 
 msgid "Flush daily"
 msgstr "Svuota quotidianamente"
 
 msgid "Flush hourly"
-msgstr ""
+msgstr "Svuota ogni ora"
 
 msgid "Flush on boot"
-msgstr ""
+msgstr "Svuota all'avvio"
 
 msgid "Flush on shutdown"
 msgstr "Svuota allo spegnimento"
 
 msgid "Hour"
-msgstr ""
+msgstr "Ora"
 
 msgid ""
 "If checked, writecache will use system memory to store changes.<br/>If "
@@ -69,51 +73,60 @@ msgid ""
 "folder. Changes are not lost if the system reboots or shuts down "
 "unexpectedly."
 msgstr ""
+"Selezionato, writecache utilizzerà la memoria di sistema per archiviare le "
+"modifiche.<br/>Se non selezionato, writecache memorizzerà tali modifiche "
+"nella cartella condivisa selezionata. Le modifiche non andranno perse in "
+"caso di riavvio o spegnimento imprevisto del sistema."
 
 msgid "Journal storage"
 msgstr "Archiviazione del journal"
 
 msgid "Level"
-msgstr ""
+msgstr "Livello"
 
 msgid ""
 "Logical (uncompressed) capacity of the zram device. Accepts M/G suffix; e.g."
 " 256M, 512M, 1G. Actual RAM used is the compressed size, typically a "
 "fraction of this."
 msgstr ""
+"Capacità logica (non compressa) del dispositivo zram. Accetta i suffissi "
+"M/G; ad es. 256M, 512M, 1G. La RAM effettiva utilizzata corrisponde alle "
+"dimensioni compresse, tipicamente una frazione di queste."
 
 msgid "Memory backing"
-msgstr ""
+msgstr "Supporto di memoria"
 
 msgid "Minute"
-msgstr ""
+msgstr "Minuto"
 
 msgid "Overlay paths and policy"
 msgstr "Percorsi overlay e criteri"
 
 msgid "RAM (tmpfs)"
-msgstr ""
+msgstr "RAM (tmpfs)"
 
 msgid "Rotate & Flush"
-msgstr ""
+msgstr "Ruota e svuota"
 
 msgid "Rotate on daily flush"
-msgstr ""
+msgstr "Ruota allo svuotamento giornaliero"
 
 msgid "Rotate on shutdown"
-msgstr ""
+msgstr "Ruota allo spegnimento"
 
 msgid "Run journalctl rotate and sync before flush"
 msgstr ""
+"Esegui la rotazione e la sincronizzazione di journalctl prima dello "
+"svuotamento"
 
 msgid "Running manual flush ..."
-msgstr ""
+msgstr "Esecuzione dello svuotamento manuale in corso..."
 
 msgid "Running manual rotate and flush ..."
-msgstr ""
+msgstr "Esecuzione della rotazione e dello svuotamento manuali in corso..."
 
 msgid "Services to reload/restart after flush"
-msgstr ""
+msgstr "Servizi da ricaricare/riavviare dopo lo svuotamento"
 
 msgid ""
 "Size for /run/omv-writecache tmpfs. Accepts %, M/G suffix; e.g. 512M, 2G, "
@@ -123,25 +136,22 @@ msgstr ""
 "esempio 512M, 2G, 25%."
 
 msgid "Status"
-msgstr ""
+msgstr "Stato"
 
 msgid "Use system memory"
-msgstr ""
+msgstr "Usa la memoria di sistema"
 
 msgid "Used to store temporary writecache changes."
-msgstr ""
+msgstr "Utilizzato per archiviare le modifiche temporanee di writecache."
 
 msgid "Workspace folder"
-msgstr ""
-
-msgid "Write Cache"
-msgstr "Cache di scrittura"
-
-msgid "Write Cache settings"
-msgstr "Impostazioni cache di scrittura"
+msgstr "Cartella di lavoro"
 
 msgid "WriteCache"
 msgstr "Cache di scrittura"
+
+msgid "WriteCache settings"
+msgstr "Impostazioni WriteCache"
 
 msgid "auto"
 msgstr "automatico"
@@ -156,7 +166,7 @@ msgid "volatile (RAM)"
 msgstr "volatile (RAM)"
 
 msgid "zram compression"
-msgstr ""
+msgstr "Compressione zram"
 
 msgid "zram size"
-msgstr ""
+msgstr "Dimensione zram"

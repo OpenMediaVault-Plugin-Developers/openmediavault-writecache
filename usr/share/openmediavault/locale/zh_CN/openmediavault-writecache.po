@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-writecache\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 15:36+0000\n"
+"POT-Creation-Date: 2026-10-13 20:52+0000\n"
 "PO-Revision-Date: 2025-08-17 20:57+0000\n"
 "Last-Translator: songming <by@songming.me>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/zh_CN/)\n"
@@ -134,14 +134,11 @@ msgstr "用于存储临时写入缓存变更。"
 msgid "Workspace folder"
 msgstr "工作区文件夹"
 
-msgid "Write Cache"
-msgstr "写缓存"
-
-msgid "Write Cache settings"
-msgstr "写缓存设置"
-
 msgid "WriteCache"
 msgstr "写缓存"
+
+msgid "WriteCache settings"
+msgstr "写缓存设置"
 
 msgid "auto"
 msgstr "自动"
